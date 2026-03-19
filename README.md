@@ -1,2 +1,3 @@
-# pro-iot-platform-9d8n
-Automated issue comment bot repository
+# Pro Iot Platform 9D8N
+
+Automated issue comment bot repository.
